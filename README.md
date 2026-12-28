@@ -11,11 +11,11 @@ I build web applications, backend services and machine-learning prototypes that 
 | Project | What it does | Technologies |
 | --- | --- | --- |
 | [FundFlow AI](https://github.com/unmesh-patil-mh/Fund-Flow-AI) | Fraud-risk detection and transaction monitoring using machine learning and rule-based analysis | React, Node.js, Express, PostgreSQL, Prisma, Python |
-| [BasketLane Support Agent](https://github.com/unmesh-patil-mh/BasketLane-Support-Agent) | Context-aware customer support with bilingual interactions, order tracking and human-in-the-loop approvals | Python, AI agents |
-| [Employee Management System](https://github.com/unmesh-patil-mh/Employee-Managing-System) | Employee management and authentication application developed during Java internship training | Java, JSP, Servlets, JDBC, MySQL |
+| [BasketLane Support Agent](https://github.com/unmesh-patil-mh/BasketLane-Support-Agent) | Context-aware customer support with bilingual interactions, order tracking and human-in-the-loop approvals | Python, Flask, rule-based NLP, Pytest |
+| [Employee Management System](https://github.com/unmesh-patil-mh/Employee_management_upgraded) | Upgraded employee management web application with authentication and structured Java source | Java, JSP, Servlets, JDBC, MySQL |
 | [Cura-X](https://github.com/unmesh-patil-mh/Hospital_Management_system) | Hospital management platform supporting emergency coordination and patient workflows | JavaScript, React |
 | [Adaptive Traffic Signal](https://github.com/unmesh-patil-mh/Adaptive-Traffic-Signal) | ML-based traffic density prediction and adaptive signal timing | Python, OpenCV, ML |
-| [Reimbursement Management](https://github.com/unmesh-patil-mh/Reimberse-Management-System) | Expense reimbursement and approval workflow project | TypeScript, Node.js, MongoDB |
+| [Reimbursement Management](https://github.com/unmesh-patil-mh/Reimberse-Management-System) | Expense reimbursement and approval workflow project | TypeScript, React, Express, PostgreSQL, Prisma |
 
 **Live demo:** [FundFlow AI](https://fund-flow-ai-sigma.vercel.app/)
 
