@@ -1,45 +1,44 @@
-<h1 align="center">Hi 👋, I'm Unmesh</h1>
+# Hi, I'm Unmesh Patil
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=unmesh-patil-mh&style=flat-square&color=blue" />
-</p>
+**Computer Engineering (B.E., 2027) · Full-Stack Development · Java · Applied AI/ML**
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=4000&color=00F72A&center=true&vCenter=true&width=500&lines=web+developer;Java+%7C+MERN+Stack;Passionate+About+Coding;Always+Learning+New+Things" />
-</p>
+I build web applications, backend services and machine-learning prototypes that solve practical problems. I enjoy designing APIs, working with databases, debugging systems and improving my problem-solving skills through Java and data structures.
 
+[LinkedIn](https://www.linkedin.com/in/unmeshpatil2005) · [LeetCode](https://leetcode.com/u/unmesh3010/) · [Email](mailto:punmesh56@gmail.com)
 
+## Featured projects
 
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [FundFlow AI](https://github.com/unmesh-patil-mh/Fund-Flow-AI) | Fraud-risk detection and transaction monitoring using machine learning and rule-based analysis | React, Node.js, Express, PostgreSQL, Prisma, Python |
+| [BasketLane Support Agent](https://github.com/unmesh-patil-mh/BasketLane-Support-Agent) | Context-aware customer support with bilingual interactions, order tracking and human-in-the-loop approvals | Python, AI agents |
+| [Employee Management System](https://github.com/unmesh-patil-mh/Employee-Managing-System) | Employee management and authentication application developed during Java internship training | Java, JSP, Servlets, JDBC, MySQL |
+| [Cura-X](https://github.com/unmesh-patil-mh/Hospital_Management_system) | Hospital management platform supporting emergency coordination and patient workflows | JavaScript, React |
+| [Adaptive Traffic Signal](https://github.com/unmesh-patil-mh/Adaptive-Traffic-Signal) | ML-based traffic density prediction and adaptive signal timing | Python, OpenCV, ML |
+| [Reimbursement Management](https://github.com/unmesh-patil-mh/Reimberse-Management-System) | Expense reimbursement and approval workflow project | TypeScript, Node.js, MongoDB |
 
+**Live demo:** [FundFlow AI](https://fund-flow-ai-sigma.vercel.app/)
 
-<!-- <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=unmesh-patil-mh&theme=radical&hide_border=true&background=0D1117" />
-</p> -->
+## Technical toolkit
 
-<!-- <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=unmesh-patil-mh&theme=react-dark&bg_color=0D1117&hide_border=true" />
-</p> -->
+- **Languages:** Java, JavaScript, Python, SQL
+- **Frontend:** React.js, Next.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, FastAPI, Java Servlets, JSP, JDBC, REST APIs
+- **Databases:** PostgreSQL, MySQL, MongoDB, Prisma
+- **Data & AI:** pandas, NumPy, scikit-learn, machine learning, NLP, AI agents
+- **Tools:** Git, GitHub, Postman, VS Code, Eclipse
 
+## Experience
 
+**Java Development Intern · Softcrowd Technologies**  
+January–February 2026 · Built an Employee Management System using Java, JSP, Servlets, JDBC and MySQL during six weeks of internship training.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/unmesh-patil-mh/unmesh-patil-mh/output/github-contribution-grid-snake-dark.svg" />
-</p>
+## Problem solving & continuous learning
 
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-
-## 🚀 About Me
-- 💻 I love building web apps
-- 🌱 Currently learning advanced backend
-- 🎯 Goal: Become top developer
+- [DSA and LeetCode solutions in Java](https://github.com/unmesh-patil-mh/DSA_Leetcode)
+- [Data structures and algorithms implementations](https://github.com/unmesh-patil-mh/DSA-with-Java)
+- Interested in backend architecture, system design, secure software and meaningful open-source collaboration.
 
 ---
 
-## 📫 Connect With Me
-Email - <a href="www.gmail.com">punmesh56@gmail.com</a>
-
+**Open to entry-level software engineering, Java development, full-stack and AI/ML opportunities.**
